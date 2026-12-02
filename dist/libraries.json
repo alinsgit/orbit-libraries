@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/alinsgit/orbit-libraries/main/schema.json",
-  "updated": "2026-12-01T13:43:06.237Z",
+  "updated": "2026-12-02T19:42:00.886Z",
   "version": "1.2.0",
   "services": {
     "php": {
@@ -202,7 +202,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-13.1.2/bintar-linux-systemd-x86_64/mariadb-13.1.2-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-13.1.2-linux-systemd-x86_64.tar.gz",
-            "sha256": "16ef2e59a4184bbd6dda37826fd195ce45b4576c8c5f1afa3b37c8c5dd7072ae"
+            "sha256": "3fd9372ac5d1f73759e13f05f96105cc8463fa26320d1c124d515c668d4c4dc5"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-13.1.2/macos-system-arm64/mariadb-13.1.2-macos13-arm64.tar.gz",
@@ -219,7 +219,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-12.3.4/bintar-linux-systemd-x86_64/mariadb-12.3.4-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-12.3.4-linux-systemd-x86_64.tar.gz",
-            "sha256": "6f67a5b933336e455f89495d020b1a8c26f45d665ad1eec24d4a288dc7df812a"
+            "sha256": "990078b43ef83a352e5833a69fbdcabb55ca4bd4d1ee63a9a11313572fa84dd4"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-12.3.4/macos-system-arm64/mariadb-12.3.4-macos13-arm64.tar.gz",
@@ -236,7 +236,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-11.8.10/bintar-linux-systemd-x86_64/mariadb-11.8.10-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-11.8.10-linux-systemd-x86_64.tar.gz",
-            "sha256": "df95aaa8fee6d84fda1b3d98cee724559a3c6b70544db9e21f00ce789720d68d"
+            "sha256": "89df35ea4a8df709550fc49ba77bb8443f27f32fce27bafb984ca20422dbfd74"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-11.8.10/macos-system-arm64/mariadb-11.8.10-macos13-arm64.tar.gz",
@@ -497,12 +497,12 @@
             "filename": "python-3.14.10-embed-amd64.zip"
           },
           "linux": {
-            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10+20261124-x86_64-unknown-linux-gnu-install_only.tar.gz",
-            "filename": "cpython-3.14.10+20261124-x86_64-unknown-linux-gnu-install_only.tar.gz"
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-x86_64-unknown-linux-gnu-install_only.tar.gz",
+            "filename": "cpython-3.14.10+20261201-x86_64-unknown-linux-gnu-install_only.tar.gz"
           },
           "macos_arm64": {
-            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.14.10+20261124-aarch64-apple-darwin-install_only.tar.gz",
-            "filename": "cpython-3.14.10+20261124-aarch64-apple-darwin-install_only.tar.gz"
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-aarch64-apple-darwin-install_only.tar.gz",
+            "filename": "cpython-3.14.10+20261201-aarch64-apple-darwin-install_only.tar.gz"
           }
         },
         "3.13": {
