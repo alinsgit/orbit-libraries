@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/alinsgit/orbit-libraries/main/schema.json",
-  "updated": "2026-12-09T09:03:47.924Z",
+  "updated": "2026-12-10T12:32:34.349Z",
   "version": "1.2.0",
   "services": {
     "php": {
@@ -81,33 +81,33 @@
       ],
       "versions": {
         "1.31": {
-          "latest": "1.31.10",
+          "latest": "1.31.11",
           "windows": {
-            "url": "https://nginx.org/download/nginx-1.31.10.zip",
-            "filename": "nginx-1.31.10.zip"
+            "url": "https://nginx.org/download/nginx-1.31.11.zip",
+            "filename": "nginx-1.31.11.zip"
           },
           "linux": {
-            "url": "https://nginx.org/download/nginx-1.31.10.tar.gz",
-            "filename": "nginx-1.31.10.tar.gz"
+            "url": "https://nginx.org/download/nginx-1.31.11.tar.gz",
+            "filename": "nginx-1.31.11.tar.gz"
           },
           "macos_arm64": {
-            "url": "https://nginx.org/download/nginx-1.31.10.tar.gz",
-            "filename": "nginx-1.31.10.tar.gz"
+            "url": "https://nginx.org/download/nginx-1.31.11.tar.gz",
+            "filename": "nginx-1.31.11.tar.gz"
           }
         },
         "1.30": {
-          "latest": "1.30.8",
+          "latest": "1.30.9",
           "windows": {
-            "url": "https://nginx.org/download/nginx-1.30.8.zip",
-            "filename": "nginx-1.30.8.zip"
+            "url": "https://nginx.org/download/nginx-1.30.9.zip",
+            "filename": "nginx-1.30.9.zip"
           },
           "linux": {
-            "url": "https://nginx.org/download/nginx-1.30.8.tar.gz",
-            "filename": "nginx-1.30.8.tar.gz"
+            "url": "https://nginx.org/download/nginx-1.30.9.tar.gz",
+            "filename": "nginx-1.30.9.tar.gz"
           },
           "macos_arm64": {
-            "url": "https://nginx.org/download/nginx-1.30.8.tar.gz",
-            "filename": "nginx-1.30.8.tar.gz"
+            "url": "https://nginx.org/download/nginx-1.30.9.tar.gz",
+            "filename": "nginx-1.30.9.tar.gz"
           }
         },
         "1.28": {
@@ -161,15 +161,15 @@
       "name": "Apache HTTP Server",
       "description": "The most widely used web server",
       "availableVersions": [
-        "2.4.71-VS18",
+        "2.4.72-VS18",
         "2.4.66-VS17"
       ],
       "versions": {
-        "2.4.71-VS18": {
-          "latest": "2.4.71",
+        "2.4.72-VS18": {
+          "latest": "2.4.72",
           "windows": {
-            "url": "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.71-261112-Win64-VS18.zip",
-            "filename": "httpd-2.4.71-261112-Win64-VS18.zip"
+            "url": "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.72-261209-Win64-VS18.zip",
+            "filename": "httpd-2.4.72-261209-Win64-VS18.zip"
           }
         },
         "2.4.66-VS17": {
@@ -202,7 +202,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-13.1.2/bintar-linux-systemd-x86_64/mariadb-13.1.2-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-13.1.2-linux-systemd-x86_64.tar.gz",
-            "sha256": "649ae1ea36f381cdcb8e11694637eca3106ec81ac4cd7e3c813d6192b2d6de38"
+            "sha256": "3fd9372ac5d1f73759e13f05f96105cc8463fa26320d1c124d515c668d4c4dc5"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-13.1.2/macos-system-arm64/mariadb-13.1.2-macos13-arm64.tar.gz",
@@ -219,7 +219,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-12.3.4/bintar-linux-systemd-x86_64/mariadb-12.3.4-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-12.3.4-linux-systemd-x86_64.tar.gz",
-            "sha256": "26868ab54e3fffa822ffe433537e9c6dde0bdaa45f45a83ef43bd72e29b58baa"
+            "sha256": "990078b43ef83a352e5833a69fbdcabb55ca4bd4d1ee63a9a11313572fa84dd4"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-12.3.4/macos-system-arm64/mariadb-12.3.4-macos13-arm64.tar.gz",
@@ -236,7 +236,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-11.8.10/bintar-linux-systemd-x86_64/mariadb-11.8.10-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-11.8.10-linux-systemd-x86_64.tar.gz",
-            "sha256": "89df35ea4a8df709550fc49ba77bb8443f27f32fce27bafb984ca20422dbfd74"
+            "sha256": "15ca40274597af84fa8f89f8248b37740c5a712c003df80b4c7b32a4486e2027"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-11.8.10/macos-system-arm64/mariadb-11.8.10-macos13-arm64.tar.gz",
@@ -460,22 +460,22 @@
           }
         },
         "27": {
-          "latest": "27.0.0-alpha.0.2.0",
+          "latest": "27.0.0-alpha.0.3.0",
           "windows": {
-            "url": "https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-win-x64.zip",
-            "filename": "node-v27.0.0-alpha.0.2.0-win-x64.zip"
+            "url": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-win-x64.zip",
+            "filename": "node-v27.0.0-alpha.0.3.0-win-x64.zip"
           },
           "linux": {
-            "url": "https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz",
-            "filename": "node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz"
+            "url": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-linux-x64.tar.gz",
+            "filename": "node-v27.0.0-alpha.0.3.0-linux-x64.tar.gz"
           },
           "macos_arm64": {
-            "url": "https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-darwin-arm64.tar.gz",
-            "filename": "node-v27.0.0-alpha.0.2.0-darwin-arm64.tar.gz"
+            "url": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-darwin-arm64.tar.gz",
+            "filename": "node-v27.0.0-alpha.0.3.0-darwin-arm64.tar.gz"
           },
           "macos_x64": {
-            "url": "https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-darwin-x64.tar.gz",
-            "filename": "node-v27.0.0-alpha.0.2.0-darwin-x64.tar.gz"
+            "url": "https://nodejs.org/dist/v27.0.0-alpha.0.3.0/node-v27.0.0-alpha.0.3.0-darwin-x64.tar.gz",
+            "filename": "node-v27.0.0-alpha.0.3.0-darwin-x64.tar.gz"
           }
         }
       }
@@ -691,21 +691,21 @@
     "deno": {
       "name": "Deno",
       "description": "Next-generation JavaScript runtime",
-      "latest": "2.9.8",
+      "latest": "2.9.9",
       "windows": {
-        "url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
         "filename": "deno-x86_64-pc-windows-msvc.zip"
       },
       "macos_arm64": {
-        "url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-apple-darwin.zip",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip",
         "filename": "deno-aarch64-apple-darwin.zip"
       },
       "macos_x64": {
-        "url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-apple-darwin.zip",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip",
         "filename": "deno-x86_64-apple-darwin.zip"
       },
       "linux": {
-        "url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-unknown-linux-gnu.zip",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip",
         "filename": "deno-x86_64-unknown-linux-gnu.zip"
       }
     },
@@ -776,9 +776,9 @@
     "composer": {
       "name": "Composer",
       "description": "PHP dependency manager",
-      "latest": "2.11.3",
+      "latest": "2.11.4",
       "all_platforms": {
-        "url": "https://getcomposer.org/download/2.11.3/composer.phar",
+        "url": "https://getcomposer.org/download/2.11.4/composer.phar",
         "filename": "composer.phar"
       }
     },
