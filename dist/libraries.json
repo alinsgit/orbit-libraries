@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/alinsgit/orbit-libraries/main/schema.json",
-  "updated": "2026-12-10T12:32:34.349Z",
+  "updated": "2026-12-11T13:13:19.063Z",
   "version": "1.2.0",
   "services": {
     "php": {
@@ -236,7 +236,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-11.8.10/bintar-linux-systemd-x86_64/mariadb-11.8.10-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-11.8.10-linux-systemd-x86_64.tar.gz",
-            "sha256": "15ca40274597af84fa8f89f8248b37740c5a712c003df80b4c7b32a4486e2027"
+            "sha256": "df95aaa8fee6d84fda1b3d98cee724559a3c6b70544db9e21f00ce789720d68d"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-11.8.10/macos-system-arm64/mariadb-11.8.10-macos13-arm64.tar.gz",
@@ -378,18 +378,18 @@
     "mongosh": {
       "name": "MongoDB Shell",
       "description": "MongoDB interactive shell (mongosh) - required for database management",
-      "latest": "2.14.3",
+      "latest": "2.14.4",
       "windows": {
-        "url": "https://downloads.mongodb.com/compass/mongosh-2.14.3-win32-x64.zip",
-        "filename": "mongosh-2.14.3-win32-x64.zip"
+        "url": "https://downloads.mongodb.com/compass/mongosh-2.14.4-win32-x64.zip",
+        "filename": "mongosh-2.14.4-win32-x64.zip"
       },
       "macos_arm64": {
-        "url": "https://downloads.mongodb.com/compass/mongosh-2.14.3-darwin-arm64.zip",
-        "filename": "mongosh-2.14.3-darwin-arm64.zip"
+        "url": "https://downloads.mongodb.com/compass/mongosh-2.14.4-darwin-arm64.zip",
+        "filename": "mongosh-2.14.4-darwin-arm64.zip"
       },
       "linux": {
-        "url": "https://downloads.mongodb.com/compass/mongosh-2.14.3-linux-x64.tgz",
-        "filename": "mongosh-2.14.3-linux-x64.tgz"
+        "url": "https://downloads.mongodb.com/compass/mongosh-2.14.4-linux-x64.tgz",
+        "filename": "mongosh-2.14.4-linux-x64.tgz"
       }
     },
     "nodejs": {
@@ -497,12 +497,12 @@
             "filename": "python-3.14.11-embed-amd64.zip"
           },
           "linux": {
-            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11+20261208-x86_64-unknown-linux-gnu-install_only.tar.gz",
-            "filename": "cpython-3.14.11+20261208-x86_64-unknown-linux-gnu-install_only.tar.gz"
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261210/cpython-3.14.11+20261210-x86_64-unknown-linux-gnu-install_only.tar.gz",
+            "filename": "cpython-3.14.11+20261210-x86_64-unknown-linux-gnu-install_only.tar.gz"
           },
           "macos_arm64": {
-            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11+20261208-aarch64-apple-darwin-install_only.tar.gz",
-            "filename": "cpython-3.14.11+20261208-aarch64-apple-darwin-install_only.tar.gz"
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261210/cpython-3.14.11+20261210-aarch64-apple-darwin-install_only.tar.gz",
+            "filename": "cpython-3.14.11+20261210-aarch64-apple-darwin-install_only.tar.gz"
           }
         },
         "3.13": {
@@ -742,34 +742,34 @@
     "mailpit": {
       "name": "Mailpit",
       "description": "Email testing tool for developers",
-      "latest": "1.34.1",
+      "latest": "1.35.0",
       "windows": {
-        "url": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-windows-amd64.zip",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.35.0/mailpit-windows-amd64.zip",
         "filename": "mailpit-windows-amd64.zip"
       },
       "macos_arm64": {
-        "url": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-darwin-arm64.tar.gz",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.35.0/mailpit-darwin-arm64.tar.gz",
         "filename": "mailpit-darwin-arm64.tar.gz"
       },
       "linux": {
-        "url": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-linux-amd64.tar.gz",
+        "url": "https://github.com/axllent/mailpit/releases/download/v1.35.0/mailpit-linux-amd64.tar.gz",
         "filename": "mailpit-linux-amd64.tar.gz"
       }
     },
     "meilisearch": {
       "name": "Meilisearch",
       "description": "Fast, typo-tolerant search engine",
-      "latest": "1.60.0",
+      "latest": "1.60.1",
       "windows": {
-        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.0/meilisearch-windows-amd64.exe",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-windows-amd64.exe",
         "filename": "meilisearch-windows-amd64.exe"
       },
       "macos_arm64": {
-        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.0/meilisearch-macos-apple-silicon",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-macos-apple-silicon",
         "filename": "meilisearch-macos-apple-silicon"
       },
       "linux": {
-        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.0/meilisearch-linux-amd64",
+        "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-linux-amd64",
         "filename": "meilisearch-linux-amd64"
       }
     },
