@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/alinsgit/orbit-libraries/main/schema.json",
-  "updated": "2026-12-21T03:37:20.175Z",
+  "updated": "2026-12-22T05:10:10.289Z",
   "version": "1.2.0",
   "services": {
     "php": {
@@ -202,7 +202,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-13.1.2/bintar-linux-systemd-x86_64/mariadb-13.1.2-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-13.1.2-linux-systemd-x86_64.tar.gz",
-            "sha256": "e3318ca5c4be5aaa5d9152a164db7b1e40f9b69a6d3c91342318eb3238964301"
+            "sha256": "3fd9372ac5d1f73759e13f05f96105cc8463fa26320d1c124d515c668d4c4dc5"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-13.1.2/macos-system-arm64/mariadb-13.1.2-macos13-arm64.tar.gz",
@@ -219,7 +219,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-12.3.4/bintar-linux-systemd-x86_64/mariadb-12.3.4-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-12.3.4-linux-systemd-x86_64.tar.gz",
-            "sha256": "6f67a5b933336e455f89495d020b1a8c26f45d665ad1eec24d4a288dc7df812a"
+            "sha256": "990078b43ef83a352e5833a69fbdcabb55ca4bd4d1ee63a9a11313572fa84dd4"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-12.3.4/macos-system-arm64/mariadb-12.3.4-macos13-arm64.tar.gz",
@@ -236,7 +236,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-11.8.10/bintar-linux-systemd-x86_64/mariadb-11.8.10-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-11.8.10-linux-systemd-x86_64.tar.gz",
-            "sha256": "89df35ea4a8df709550fc49ba77bb8443f27f32fce27bafb984ca20422dbfd74"
+            "sha256": "df95aaa8fee6d84fda1b3d98cee724559a3c6b70544db9e21f00ce789720d68d"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-11.8.10/macos-system-arm64/mariadb-11.8.10-macos13-arm64.tar.gz",
