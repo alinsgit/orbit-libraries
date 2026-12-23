@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/alinsgit/orbit-libraries/main/schema.json",
-  "updated": "2026-12-22T05:10:10.289Z",
+  "updated": "2026-12-23T04:27:08.662Z",
   "version": "1.2.0",
   "services": {
     "php": {
@@ -236,7 +236,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-11.8.10/bintar-linux-systemd-x86_64/mariadb-11.8.10-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-11.8.10-linux-systemd-x86_64.tar.gz",
-            "sha256": "df95aaa8fee6d84fda1b3d98cee724559a3c6b70544db9e21f00ce789720d68d"
+            "sha256": "89df35ea4a8df709550fc49ba77bb8443f27f32fce27bafb984ca20422dbfd74"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-11.8.10/macos-system-arm64/mariadb-11.8.10-macos13-arm64.tar.gz",
@@ -711,21 +711,21 @@
     "deno": {
       "name": "Deno",
       "description": "Next-generation JavaScript runtime",
-      "latest": "2.9.9",
+      "latest": "2.9.10",
       "windows": {
-        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-pc-windows-msvc.zip",
         "filename": "deno-x86_64-pc-windows-msvc.zip"
       },
       "macos_arm64": {
-        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-apple-darwin.zip",
         "filename": "deno-aarch64-apple-darwin.zip"
       },
       "macos_x64": {
-        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-apple-darwin.zip",
         "filename": "deno-x86_64-apple-darwin.zip"
       },
       "linux": {
-        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip",
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-unknown-linux-gnu.zip",
         "filename": "deno-x86_64-unknown-linux-gnu.zip"
       }
     },
