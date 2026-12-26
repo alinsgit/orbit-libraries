@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/alinsgit/orbit-libraries/main/schema.json",
-  "updated": "2026-12-25T04:56:51.760Z",
+  "updated": "2026-12-26T04:12:12.452Z",
   "version": "1.2.0",
   "services": {
     "php": {
@@ -202,7 +202,7 @@
           "linux": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-13.1.2/bintar-linux-systemd-x86_64/mariadb-13.1.2-linux-systemd-x86_64.tar.gz",
             "filename": "mariadb-13.1.2-linux-systemd-x86_64.tar.gz",
-            "sha256": "3fd9372ac5d1f73759e13f05f96105cc8463fa26320d1c124d515c668d4c4dc5"
+            "sha256": "649ae1ea36f381cdcb8e11694637eca3106ec81ac4cd7e3c813d6192b2d6de38"
           },
           "macos_arm64": {
             "url": "https://mirror.kumi.systems/mariadb/mariadb-13.1.2/macos-system-arm64/mariadb-13.1.2-macos13-arm64.tar.gz",
@@ -484,22 +484,70 @@
       "name": "Python",
       "description": "General-purpose programming language",
       "availableVersions": [
+        "3.14",
         "3.13",
-        "3.12"
+        "3.12",
+        "3.11"
       ],
       "versions": {
-        "3.13": {
-          "latest": "3.13.12",
+        "3.14": {
+          "latest": "3.14.11",
           "windows": {
-            "url": "https://www.python.org/ftp/python/3.13.12/python-3.13.12-embed-amd64.zip",
-            "filename": "python-3.13.12-embed-amd64.zip"
+            "url": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-embed-amd64.zip",
+            "filename": "python-3.14.11-embed-amd64.zip"
+          },
+          "linux": {
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.14.11+20261215-x86_64-unknown-linux-gnu-install_only.tar.gz",
+            "filename": "cpython-3.14.11+20261215-x86_64-unknown-linux-gnu-install_only.tar.gz"
+          },
+          "macos_arm64": {
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.14.11+20261215-aarch64-apple-darwin-install_only.tar.gz",
+            "filename": "cpython-3.14.11+20261215-aarch64-apple-darwin-install_only.tar.gz"
+          }
+        },
+        "3.13": {
+          "latest": "3.13.17",
+          "windows": {
+            "url": "https://www.python.org/ftp/python/3.13.17/python-3.13.17-embed-amd64.zip",
+            "filename": "python-3.13.17-embed-amd64.zip"
+          },
+          "linux": {
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261021/cpython-3.13.17+20261021-x86_64-unknown-linux-gnu-install_only.tar.gz",
+            "filename": "cpython-3.13.17+20261021-x86_64-unknown-linux-gnu-install_only.tar.gz"
+          },
+          "macos_arm64": {
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261021/cpython-3.13.17+20261021-aarch64-apple-darwin-install_only.tar.gz",
+            "filename": "cpython-3.13.17+20261021-aarch64-apple-darwin-install_only.tar.gz"
           }
         },
         "3.12": {
-          "latest": "3.12.8",
+          "latest": "3.12.10",
           "windows": {
-            "url": "https://www.python.org/ftp/python/3.12.8/python-3.12.8-embed-amd64.zip",
-            "filename": "python-3.12.8-embed-amd64.zip"
+            "url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip",
+            "filename": "python-3.12.10-embed-amd64.zip"
+          },
+          "linux": {
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20250529/cpython-3.12.10+20250529-x86_64-unknown-linux-gnu-install_only.tar.gz",
+            "filename": "cpython-3.12.10+20250529-x86_64-unknown-linux-gnu-install_only.tar.gz"
+          },
+          "macos_arm64": {
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20250529/cpython-3.12.10+20250529-aarch64-apple-darwin-install_only.tar.gz",
+            "filename": "cpython-3.12.10+20250529-aarch64-apple-darwin-install_only.tar.gz"
+          }
+        },
+        "3.11": {
+          "latest": "3.11.9",
+          "windows": {
+            "url": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip",
+            "filename": "python-3.11.9-embed-amd64.zip"
+          },
+          "linux": {
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20240814/cpython-3.11.9+20240814-x86_64-unknown-linux-gnu-install_only.tar.gz",
+            "filename": "cpython-3.11.9+20240814-x86_64-unknown-linux-gnu-install_only.tar.gz"
+          },
+          "macos_arm64": {
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20240814/cpython-3.11.9+20240814-aarch64-apple-darwin-install_only.tar.gz",
+            "filename": "cpython-3.11.9+20240814-aarch64-apple-darwin-install_only.tar.gz"
           }
         }
       }
